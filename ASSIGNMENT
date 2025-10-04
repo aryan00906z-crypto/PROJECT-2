@@ -1,0 +1,28 @@
+<HTML>
+<HEAD>
+    <TITLE>FRUITS</TITLE>
+</HEAD>
+<H1><Mark>FAVOURITE FRUITS</Mark></H1>
+<UL>
+    <LI>APPLE</LI>
+    <LI>MANGO</LI>
+    <LI>PINEAPPLE</LI>
+    <LI>WATERMELON</LI>
+    <LI>KIWI</LI>
+    <BR>
+        <BR>
+            <div>
+            </div>
+            <HTML>
+                <HEAD>
+                    <TITLE>PLACES</TITLE>
+                </HEAD>
+                <H1><mark>FAVOURITE PLACES</mark></H1>
+                <UL>
+                    <LI>BALI</LI>
+                    <LI>VIETNAM</LI>
+                    <LI>SPAIN</LI>
+                    <LI>ITALY</LI>
+                    <LI>CHINA</LI>
+
+                    

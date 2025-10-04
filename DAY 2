@@ -1,0 +1,142 @@
+<!DOCTYPE HTML>
+<HTML>
+    <HEAD>
+        PRACTICE QUESTION-1
+        <TITLE>Table</TITLE>
+    </head>
+    <body>
+        <table BORDER="N">
+            <tr>
+                <th>ROLL NO</th>
+                <th>NAME</th>
+                <th>MARKS</th>
+            </tr>
+            <TR>
+            <TD>1</TD>
+            <TD>ABC</TD>
+            <TD>20</TD>
+            </TR>
+            <TR>
+                <TD>2</TD>
+                <TD>JKL</TD>
+                <TD>19</TD>
+            </TR>
+ <TR>
+    <TD>3</TD>
+    <TD>XYZ</TD>
+    <TD>15</TD>
+ </TR>
+ <TR>
+    <TD>4</TD>
+    <TD>PQR</TD>
+    <TD>12</TD>
+ </TR>
+ <TR>
+    <TD>5</TD>
+    <TD>GHJ</TD>
+    <TD>1</TD>
+ </TR>
+ <TR>
+    <TD>6</TD>
+    <TD>DBD</TD>
+    <TD>7</TD>
+ </TR>
+ <TR>
+    <TD>7</TD>
+    <TD>HHG</TD>
+    <TD>19</TD>
+ </TR>
+        </table>
+    </body>
+</HTML>
+<HR>
+    <HR>
+        <HR>
+            PRACTISE QUESTION-2
+<table BORDER="N">
+<TR>
+    <TH>MONDAY</TH>
+    <TH>TUESDAY</TH>
+    <TH>WEDNESDAY</TH>
+    <TH>THURSDAY</TH>
+    <TH>FRIDAY</TH>
+    <TH>SATURDAY</TH>
+</TR>
+<TR>
+    <TD>SUBJECT-A(N-201)</TD>
+    <TD>SUBJECT-B(N-202)</TD>
+    <TD>SUBJECT-C(N-203)</TD>
+    <TD>SUBJECT-D(N-204)</TD>
+    <TD>SUBJECT-E(N-205)</TD>
+    <TD>SUBJECT-F(N-206)</TD>
+</TR>
+<TR>
+    <TD>SUBJECT-B(N-201)</TD>
+    <TD>SUBJECT-A(N-202)</TD>
+
+    <TD>SUBJECT-D(N-203)</TD>
+    <TD>SUBJECT-F(N-204)</TD>
+    <TD>SUBJECT-D(N-205)</TD>
+    <TD>SUBJECT-E(N-206)</TD>
+</TR>
+<TR>
+    <TD>SUBJECT-A(N-201)</TD>
+    <TD>SUBJECT-A(N-202)</TD>
+    <TD>SUBJECT-C(N-203)</TD>
+    <TD>SUBJECT-F(N-204)</TD>
+    <TD>SUBJECT-D(N-205)</TD>
+    <TD>SUBJECT-F(N-206)</TD>
+</TR>
+<TR>
+    <TD>SUBJECT-A(N-201)</TD>
+    <TD>SUBJECT-B(N-202)</TD>
+    <TD>SUBJECT-C(N-203)</TD>
+    <TD>SUBJECT-D(N-204)</TD>
+    <TD>SUBJECT-E(N-205)</TD>
+    <TD>SUBJECT-F(N-206)</TD>
+</TR>
+<TR>
+    <TD>SUBJECT-A(N-201)</TD>
+    <TD>SUBJECT-B(N-202)</TD>
+    <TD>SUBJECT-C(N-203)</TD>
+    <TD>SUBJECT-D(N-204)</TD>
+    <TD>SUBJECT-E(N-205)</TD>
+    <TD>SUBJECT-F(N-206)</TD>
+</TR>
+</table>
+<HR>
+    <HR>
+        <HR>
+            PRACTISE QUESTION-3
+<TABLE BORDER="N">
+    <TR>
+        <TH colspan="2">SPORTS</TH>
+        <TH>WINNING-TEAM</TH>
+        <TH>LOSER-TEAM</TH>
+    </TR>
+    <TR>
+        <TD>FOOTBALL</TD>
+        <TD>DELTAS</TD>
+        <TD>PAPER-X</TD>
+    </TR>
+
+    <TR>
+        <TD>KABBADI</TD>
+        <TD>TEAM-VECTOR</TD>
+        <TD>TEAM-TG</TD>
+    </TR>
+    <TR>
+        <TD>ATHELETICS</TD>
+        <TD>DELTAS</TD>
+        <TD>TEAM-OMEN</TD>
+    </TR>
+    <TR>
+        <TD>BASKETBALL</TD>
+        <TD>PAPER-X</TD>
+        <TD>DELTAS</TD>
+    </TR>
+</TABLE>
+<HR>
+    <HR>
+        <HR>
+            <HR>

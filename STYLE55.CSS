@@ -1,0 +1,110 @@
+
+h1{
+    
+    width: 200px;HEIGHT: 100px;border: 50px solid brown;
+    border-collapse: collapse;
+    padding: 50px;
+    text-align: center;
+}
+h2{
+    font-family: 'WARNES',cursive;
+    font-size: 80px;
+    color: rgb(87, 21, 21);
+    text-align: center;
+    text-shadow:#00eaff
+    0 0 5px#FFF,
+    0 0 10px#FFF,
+    0 0 20px #ff00de,
+    0 0 30px #ff00de,
+    0 0 40px #ff00de,
+    0050PX #00eaff,
+    0060px #00eaff,
+    0070px #00eaff,
+}
+P{
+    background-color: rgb(175, 28, 28);
+    margin: 100px;
+    border: 1.5px dashed black;
+    padding: 20px;
+    max-width: 400px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-shadow: 2PX 2PX rosybrown;
+    text-align: center;
+}
+.IMAGESTYLE{
+    width: 1000PX;
+    HEIGHT: 1000PX;
+    background-image: url(Web_of_Spider-Man_Vol_1_129-1.png),url(pu-removebg-preview.png);
+    background-size: left,right,50PX 20PX;
+    background-repeat: no-repeat, repeat;
+    background-position: center, RIGHT;
+    padding: 50PX;
+    margin: 50px;
+    border: 20PX solid #692f2f;
+}
+.gradient1{
+    width: 200px;
+    height: 100px;
+  background: linear-gradient(45deg,white,yellow,red,orange);
+}
+.gradient2{
+    width: 200px;
+    height: 100px;
+  background: linear-gradient 45deg,white,lightpink,pink,red;
+}
+.link{
+    color:aqua;
+}
+.link:visited{
+    color: springgreen;
+}
+.link:hover{
+    color: aliceblue;
+}
+.link:active{
+    color: brown;
+}
+.star{
+    width:300px;
+    opacity: 0.7;
+    filter:blur(2px)
+}
+.star:hover{
+    opacity: 1;
+    border:2px solid white;
+    filter:none;
+}
+@media screen and (min-width:480px) and (max-width:780px) {
+    body{
+        background-color: aqua;
+    }
+}
+.unlist{
+    list-style-type: disc
+    margin 0;
+    padding: 0;
+}
+.unlist li{
+    display: inline-block;
+}
+span{
+    display: block;
+
+}
+.exe1{
+    background-color: #00eaff;
+    padding: 10px;
+    display:flex;
+    flex-direction: row-reverse;
+    gap: 10px;
+}
+.ex1>span{
+    color: aliceblue;
+    background-color: aquamarine;
+    padding: 10px;
+}
+.container{
+    display: grid;
+    grid-template-coloumns: auto auto auto;
+    column-gap: 20px;
+}

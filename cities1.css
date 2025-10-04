@@ -1,0 +1,102 @@
+/* Universal Styles and Resets */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Ensures padding doesn't affect the final width/height */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9; /* Light grey background */
+    color: #333;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+/* Header and Navigation Styles */
+header {
+    background-color: #ffffff;
+    padding: 10px 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky; /* Makes the header stick to the top on scroll */
+    top: 0;
+    z-index: 1000;
+}
+
+header H2 {
+    margin: 0;
+    font-size: 1.8em;
+    color: #2c3e50;
+}
+
+nav ul {
+    list-style: none; /* Removes bullet points */
+    display: flex; /* Aligns items in a row */
+    align-items: center; /* Vertically centers the items */
+}
+
+/* This class replaces .LON to be more descriptive */
+.logo {
+    margin-right: auto; /* Pushes all other nav items to the right */
+}
+
+nav li {
+    margin: 0 5px; /* Adds a little space between nav items */
+    height: auto; /* Let content define the height */
+    border: none; /* No border needed on the list item */
+}
+
+nav a {
+    text-decoration: none; /* Removes underline from links */
+    color: #555; /* Link color */
+    display: block; /* Makes the whole area clickable */
+    padding: 10px 15px; /* Space inside the link button */
+    border-radius: 5px; /* Slightly rounded corners */
+    transition: background-color 0.3s ease, color 0.3s ease; /* Smooth hover effect */
+}
+
+/* Style for link on hover - corrected selector (no space) */
+nav a:hover {
+    background-color: antiquewhite;
+    color: #000; /* Black text on hover */
+}
+
+/* Main Content Grid for City Sections */
+.content-grid {
+    display: grid;
+    /* Creates responsive columns: they fit as many as possible, with a minimum width of 350px */
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 25px; /* Space between the grid items (the sections) */
+    max-width: 1200px; /* Sets a max width for the content */
+    margin: 25px auto; /* Adds space on top/bottom and centers the grid horizontally */
+    padding: 0 20px; /* Ensures content doesn't touch screen edges on small devices */
+}
+
+/* Section and Article Styling */
+section {
+    padding: 0; /* Padding is now on the article element */
+    display: flex; /* Allows the article to fill the section's height */
+    flex-direction: column;
+}
+
+article {
+    background-color: #ffffff; /* White background for each card */
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    flex-grow: 1; /* Makes all articles in a row the same height */
+}
+
+article h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: #34495e;
+}
+
+article p {
+    line-height: 1.6; /* Improves readability */
+}

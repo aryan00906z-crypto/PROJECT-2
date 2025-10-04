@@ -1,0 +1,39 @@
+ul{
+    list-style-type:  ;
+}
+table{
+    border: 2px solid brown;
+    border-collapse: collapse;
+    padding: 5px;
+    text-align: center;
+}
+td,th{
+    border: 1.5px solid rgb(153, 153, 170);
+    padding: 10px;
+
+}
+th{
+    background-color: rgb(97,97,197)
+    color white;
+
+}
+tr:nth-child(even){
+    background-color:turquoise;
+
+}
+p{
+    background-color: rgb(126, 126, 163);
+    margin: 100px;
+    border: 5px black;
+    padding: 20px;
+}
+#main-title{
+    color: antiquewhite;
+    font-size: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.highlight{
+    color:red;
+    background: yellow;
+    font-size: 18px;
+}

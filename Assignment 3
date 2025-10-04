@@ -1,0 +1,18 @@
+<!DOCTYPE HTML>
+<HTML>
+    <HEAD>
+        <TITLE>resume</TITLE>
+    </head>
+    <body>
+        <u><b>PERSONAL INFORMATION</b></u>
+        <P>Name:First Name and Last Name</P>
+        <p>Address:Physical Address</p>
+        <p>Email:Email Address</P>
+            <p>Date of birth</p>
+            <br>
+            <u><b>PERSONAL PROFILE</b></u>
+            <P>3-4 Sentences descriing your intrests,skills and experience. Use first person("I" format) and describe any traits that make you stand out. This is a great way to personally introduce yourself to employers!</P>
+            <br>
+         <u><b>WORK EXPERIENCE</b></u>
+         <p><span style="text-align:left;">05/2024 TO 05/2026</span> <span>Job</span>
+         
